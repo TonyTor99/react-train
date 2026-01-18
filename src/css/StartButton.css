@@ -1,0 +1,15 @@
+.btn-start {
+    font-size: 17px;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    background-color: rgb(194, 194, 194);
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background-color 0.5s ease-out;
+    transition: color 0.5s ease-out;
+}
+
+.btn-start:hover {
+    background-color: rgb(66, 66, 66);
+    color: white;
+}
