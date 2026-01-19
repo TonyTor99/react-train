@@ -1,0 +1,18 @@
+.btn-cont {
+  display: flex;
+  justify-content: center;
+}
+
+.under-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.under-h {
+  text-align: center;
+  font-size: 30px;
+}

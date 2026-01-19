@@ -1,9 +1,9 @@
 import '../css/StartButton.css'
 
-function StartButton () {
+function StartButton (props) {
     return (
-        <button className="btn-start">
-            Начать
+        <button className="btn-start" onClick={props.onClick}>
+            {props.label}
         </button>
     )
 }
