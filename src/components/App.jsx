@@ -3,12 +3,18 @@ import "../css/App.css";
 import Header from "./Header";
 import StartButton from "./StartButton";
 import StatusCard from "./StatusCard";
+import InputPlace from "./InputPlase";
 
 function App() {
   const [start, setStart] = useState(false);
+  const [name, setName] = useState('')
 
   function onnOff() {
-    setStart((prev) => !prev);
+    setStart(prev => {setName("");return !prev});
+  }
+
+  function changeInput(e) {
+    setName(e.target.value.trimStart())
   }
 
   const label = start ? "Сбросить" : "Начать";
@@ -21,7 +27,8 @@ function App() {
         <div className="btn-cont">
           <StartButton label={label} onClick={onnOff} />
         </div>
-        {start && <StatusCard/>}
+        {start && <InputPlace name={name} count={name.length} onChange={changeInput}/>}
+        {start && <StatusCard name={name}/>}
       </div>
     </>
   );

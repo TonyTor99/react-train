@@ -1,8 +1,12 @@
 .header-container {
   display: flex;
   justify-content: center;
+  padding: 28px 16px 10px;
 }
 
 .header-text {
   text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 18px;
+  color: var(--muted);
 }

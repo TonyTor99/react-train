@@ -1,15 +1,22 @@
 .btn-start {
-    font-size: 17px;
-    padding: 10px 20px;
+    font-size: 15px;
+    padding: 12px 26px;
     text-transform: uppercase;
-    background-color: rgb(194, 194, 194);
+    letter-spacing: 0.12em;
+    background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+    color: #1b1b1f;
     cursor: pointer;
-    border-radius: 10px;
-    transition: background-color 0.5s ease-out;
-    transition: color 0.5s ease-out;
+    border-radius: 999px;
+    border: none;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-start:hover {
-    background-color: rgb(66, 66, 66);
-    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.4);
+}
+
+.btn-start:active {
+    transform: translateY(1px);
 }
